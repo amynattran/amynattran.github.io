@@ -1,16 +1,43 @@
-<!doctype html>
-<html lang = "en">
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta charset="UTF-8">
-        <title>Amy Tran</title>
-        <link rel="stylesheet" href="css/style.css">
-        <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    </head>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Snake Game</title>
 
-    <body>
-        <div>
-            <p>Here is my text</p>
-        </div>
-    </body>
+    <style media="screen">
+      #canvas {
+        /* border: 3px solid black; */
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+      }
+      #score {
+        border: 3px solid black;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+      }
+
+      .game {
+        /* border: 3px solid black; */
+        text-align: center;
+
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="game">
+      <h1>Snek</h1>
+      <canvas id="canvas" width="600" height="660"></canvas>
+      <!-- <img id="snek_pic" src="snek.png" alt="snek" width = "100" height = "100"> -->
+      <!-- <canvas id = "score" width = "600" height = "60"></canvas> -->
+      <!-- javascript -->
+      <script src="src/snake.js"></script>
+
+      <p>Coding done by: Amy Tran <br>Drawings done by: Annabelle Tran</p>
+    </div>
+
+
+  </body>
 </html>
